@@ -1,7 +1,7 @@
-# ChargeMesh AI
+# ChargeMesh 
 ### Intelligent EV Charging Networks, Autonomous Energy Management & Infrastructure Optimization
 
-**Day 34 | Daily Data Science & DSA Challenge**
+
 
 Deep Learning · Graph Neural Networks · Reinforcement Learning · Operations Research · Energy Intelligence
 
@@ -770,11 +770,7 @@ ChargeMesh AI demonstrates the integration of multiple computational disciplines
 
 Aspiring Data Scientist
 
-B.Sc. Data Science
 
-B. K. Birla College (Autonomous)
-
-**Day 34 — Daily Data Science & DSA Challenge**
 
 ---
 
